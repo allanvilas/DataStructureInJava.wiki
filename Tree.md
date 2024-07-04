@@ -1,0 +1,12 @@
+- **Features**:
+- **insert(T value)**: Inserts a new element into the tree.
+- **preOrder()**: Returns a list of elements in pre-order.
+- **inOrder()**: Returns a list of elements in in-order.
+- **posOrder()**: Returns a list of elements in post-order.
+- **BFS(T value)**: Performs a Breadth-First Search (BFS) on the tree.
+
+- **Future Implementations**:
+- **DFS(T value)**: Performs a Depth-First Search (DFS) on the tree.
+- **height()**: Returns the height of the tree.
+- **isBalanced()**: Checks if the tree is balanced.
+- **remove(T value)**: Removes a specific element from the tree.
