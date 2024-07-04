@@ -1,4 +1,4 @@
 ## Home
 
 ## Structures
-* [Linked List]()
+* [Linked List](https://github.com/allanvilas/DataStructureInJava/wiki/Linked-List)
