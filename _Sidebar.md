@@ -1,0 +1,4 @@
+## Home
+
+## Structures
+* [Linked List]()
